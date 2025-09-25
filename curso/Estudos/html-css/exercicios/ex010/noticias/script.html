@@ -1,0 +1,37 @@
+instrument { 
+    name = "S/R Multi Timeframe", 
+    short_name = "S/R MTF", 
+    icon = ".", 
+    overlay = true 
+}
+
+-- === Dados dos timeframes ===
+sec_H1 = security(current_ticker_id, "1h")
+sec_H4 = security(current_ticker_id, "4h")
+sec_D1 = security(current_ticker_id, "1d")
+
+-- === Verifica se os dados estão disponíveis ===
+if sec_H1 and sec_H4 and sec_D1 and sec_H1.open_time == open_time then
+
+    -- === Suporte e Resistência H1 ===
+    high_H1 = highest(sec_H1.high, 10)
+    low_H1  = lowest(sec_H1.low, 10)
+
+    hline(high_H1, "Resistência H1", "red", 2)
+    hline(low_H1, "Suporte H1", "green", 2)
+
+    -- === Suporte e Resistência H4 ===
+    high_H4 = highest(sec_H4.high, 10)
+    low_H4  = lowest(sec_H4.low, 10)
+
+    hline(high_H4, "Resistência H4", "orange", 2)
+    hline(low_H4, "Suporte H4", "lime", 2)
+
+    -- === Suporte e Resistência D1 ===
+    high_D1 = highest(sec_D1.high, 10)
+    low_D1  = lowest(sec_D1.low, 10)
+
+    hline(high_D1, "Resistência D1", "purple", 2)
+    hline(low_D1, "Suporte D1", "blue", 2)
+
+end

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="lsp-ico.ico" type="image/x-icon">
+    <title>Mídias em HTML5</title>
+</head>
+<body>
+ <h1>Imagem dinâmica</h1>
+ <p>Tente abrir esse site em vários dispositivos difrentes ou simplismente aumente ou dimidua o tamanho do seu navegador.</p>
+ <picture>
+    <source media="(max-width:750px)" srcset="imagens/fundo-p.png" type="image/png">
+    <source media="(max-width: 1050px)" srcset="imagens/fundo-m.png" type="image/png">
+    <img src="imagens/fundo-g.png" alt="Imagem flexível">
+ </picture>
+ 
+ <h1>Reproduzindo Áudio</h1>
+ <p>Vamos aprender a reproduzir áudio em HTML5.</p>
+ <!--<audio src="midias/voz_paloma.m4a" controls></audio>
+ Esse formato simples é compativel com MP3 WAV OGG-->
+ <audio preload="metadata" autoplay controls loop>
+    <!--dentro de preload pode ser digitado "auto" ou "metadata" o "loop" pode ser adicionado para que arquivos curtos volte a reproduzir automatico quando terminar-->
+    <source src="midias/voz_paloma.m4a" type="audio/mpeg">
+    <source src="midias/voz_paloma.ogg" type="audio/ogg"r
+    <source src="midias/voz_paloma.wav" type="audio/wav">
+    <p>Ifelismente seu navegador não consegue reproduzir áudio. <a href="midias/voz_paloma.m4a">Clique aqui para baixar o arquivo</a></p>
+    <!--Ambos os formatos rodan o áudio digitando autoplay controls se digitar somente autoplay não funciona-->
+ </audio>
+</body>
+</html>

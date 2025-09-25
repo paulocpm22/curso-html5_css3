@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="lsp-ico.ico" type="image/x-icon">
+    <title>Gradiente em CSS</title>
+    <style>
+        /* configuração da cor de fundo, configuração local, tem q significações globais das  CSS
+        heght: ; siguinifica altura */
+        * {
+            height: 100%;
+        }
+        /* para apenas uma cor de fundo usa o background-color: ; */
+         /* para degradê usa o background-image: linear-gradient(to bottom"para baixo", , , , );
+         linear-gradient(to right"para direita", , , , );
+         linear-gradient(to laft"para esquerda", , , , );
+         linear-gradient(to top"para cima", , , , );
+         linear-gradient(to bottom"para baixo", , , , );
+         radial-gradient(circle"em circulo", , , , ); 
+         linear-gradient(to bottom"para baixo", , , , ); */
+        body {
+            background-color: cadetblue;
+            background-image: linear-gradient(to bottom, #4186FB 10%, #C72429, #EF4136, #FFBC03, #00AB41);
+            /* para escolher o tamanho da cor basta colocar uma porcentagem após a mesma
+            ex: o azul acima
+            background-attachment: fixed; é usado para fixar a tela para que a mesma não tenha rolagem */
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body>
+ <h1>Testando Gradiente</h1>   
+</body>
+</html>

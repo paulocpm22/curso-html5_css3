@@ -1,0 +1,40 @@
+@ charset "UTF-8";
+
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-image: linear-gradient(to right, #731702, #F27405);
+}
+
+main{
+    background-color: white;
+    /*border-radius: 10px; arredodamento de borda*/
+    border-radius: 10px;
+     /* box-shadow: 10px 10px 10px  #02735E; faz uma borda ou sombra*/
+     box-shadow: 10px 10px 10px  #73170254;
+    /*width: 600px; siguinifica largura*/
+    width: 600px;
+    /*paddig: ; siguinifica acochoamento*/
+    padding: 10px;
+    /*margin: auto; sempre fica no meio indepndente do tamanho*/
+    margin: auto;
+}
+
+h1{
+    color: #02735E;
+    /*text-align: center; centraliza o texto*/
+    text-align: center;
+    /*text-shadow: 1px 1px 2px #01171396; sombra no texto*/
+    text-shadow: 1px 1px 2px #01171396;
+}
+
+h2{
+    color: #03A678;
+}
+
+p{
+    text-align: justify;
+    color: #014040;
+}
